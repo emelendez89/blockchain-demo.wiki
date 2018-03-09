@@ -5,7 +5,7 @@ The idea of this repository is to be a good starting point for anyone interested
 The next steps (open to discussion) are:
 
 1. Implement a decentralized architecture / replication model.
-2. Add PGP encryption to data property.
+2. Add gpg encryption to data property.
 3. Use Merkle Tree for quick validation. 
 4. Implement a modular structure for replaceable consensus algorithms.
 
